@@ -3,7 +3,7 @@
 
 package:
   name: r-reprex
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: c860368cbc7ef90ea786fb61ab6fa42cd89b5258be48652abc20ad414001879c
 
 build:
-  number: 2
+  number: 3
   noarch: generic
   rpaths:
     - lib/R/lib/
